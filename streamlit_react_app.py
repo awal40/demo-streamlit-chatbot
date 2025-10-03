@@ -19,7 +19,7 @@ with st.sidebar:
     
     # Create a text input field for the Google AI API Key.
     # 'type="password"' hides the key as the user types it.
-    google_api_key = st.text_input("AIzaSyDxhh-Hip7GaCFDDEZWw0cBflxaXhT9uos", type="password")
+    google_api_key = st.text_input("Type your API Key here", type="password")
     
     # Create a button to reset the conversation.
     # 'help' provides a tooltip that appears when hovering over the button.
@@ -129,4 +129,5 @@ if prompt:
     with st.chat_message("assistant"):
         st.markdown(answer)
     # 5. Add the assistant's response to the message history list.
+
     st.session_state.messages.append({"role": "assistant", "content": answer})
